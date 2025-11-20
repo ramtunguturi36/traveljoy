@@ -1,0 +1,5 @@
+{
+  "name": "Travel Buddy AI",
+  "description": "A smart travel companion app connecting travelers and generating personalized itineraries using Gemini AI.",
+  "requestFramePermissions": []
+}
